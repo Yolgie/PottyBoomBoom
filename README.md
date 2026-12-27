@@ -29,12 +29,12 @@ The Base Station provides charging facilities, technical support and a temporary
 
 ### Hardware
 
-The 40C3 expedition consists of nine portable, battery-powered speakers:
+The 40C3 expedition consists of 13 portable, battery-powered speakers:
 
 - 1× ZEALOT S6[^7]
 - 1× MIFA A20[^8] (one is still missing after 39C3 😢)
-- 2× Ortizan Bluetooth Speaker[^9]
-- 3× LAMAX Sounder2 Mini[^12]
+- 5× Ortizan Bluetooth Speaker[^9]
+- 4× LAMAX Sounder2 Mini[^12]
 - 2× Eageroo Mini Bluetooth Speaker[^13]
 
 ### Contact
